@@ -4,3 +4,6 @@ These are the wireframes of the app.
 
 # Registration activity
 ![](http://i.imgur.com/U9AYoxK.png)
+
+# Splash screen
+![]([img]http://i.imgur.com/wPhrjnI.png[/img])
