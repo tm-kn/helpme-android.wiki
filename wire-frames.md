@@ -1,3 +1,6 @@
 These are the wireframes of the app.
+# Login activity
 ![](http://i.imgur.com/BceUKhm.png)
-![![](http://imgur.com/a/Od6s1.png)
+
+# Registration activity
+![](http://i.imgur.com/U9AYoxK.png)
